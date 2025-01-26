@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Dhruv Lodaliya</h1>
 <h3 align="center">A passionate Software developer from India</h3>
 
-- 🔭 I’m currently working on **MERN-STACK**
+- 🔭 I’m currently working on **MERN-STACK , Java (Spring)**
 
-- 🌱 I’m currently learning **.NET , Python**
+- 🌱 I’m currently learning **Spring-boot**
 
 - 👯 I’m looking to collaborate on **Full Stack projects.**
 
