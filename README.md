@@ -32,12 +32,12 @@
 
 ### Tech I work with
 
-**Languages:** Java · TypeScript · JavaScript · SQL · Groovy · Swift
-**Backend:** Spring Boot · Spring Security · Spring Data JPA · Spring Cloud · Node.js · Express · REST · JWT · Microservices
-**Mobile:** React Native · Swift / WidgetKit · Detox
-**AI:** OpenAI API · Anthropic Claude API · Claude Code · MCP
-**Data:** PostgreSQL · MySQL · MongoDB · Firestore · Redis · Oracle DB
-**Cloud & DevOps:** GCP (Cloud Run, Functions, Scheduler) · Firebase · AWS · Docker · GitHub Actions · Fastlane
+- **Languages:** Java · TypeScript · JavaScript · SQL · Groovy · Swift
+- **Backend:** Spring Boot · Spring Security · Spring Data JPA · Spring Cloud · Node.js · Express · REST · JWT · Microservices
+- **Mobile:** React Native · Swift / WidgetKit · Detox
+- **AI:** OpenAI API · Anthropic Claude API · Claude Code · MCP
+- **Data:** PostgreSQL · MySQL · MongoDB · Firestore · Redis · Oracle DB
+- **Cloud & DevOps:** GCP (Cloud Run, Functions, Scheduler) · Firebase · AWS · Docker · GitHub Actions · Fastlane
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="36" height="36"/>
