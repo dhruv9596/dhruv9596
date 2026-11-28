@@ -1,33 +1,54 @@
 <h1 align="center">Hi 👋, I'm Dhruv Lodaliya</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+<h3 align="center">Software Engineer · Backend & Full-Stack · Java / Spring Boot · Node.js / TypeScript · React Native</h3>
 
-- 🔭 I’m currently working on **MERN-STACK , Java (Spring)**
-
-- 🌱 I’m currently learning **Spring-boot**
-
-- 👯 I’m looking to collaborate on **Full Stack projects.**
-
-- 🤝 I’m looking for help with **Socket.IO**
-
-- 💬 Ask me about **MERN Stack , Java**
-
-- 📫 How to reach me **dhruvlodaliya9596@gmail.com**
-
-- ⚡ Fun fact **I think I'm Backend lover.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/dhruv_lodaliya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="dhruv_lodaliya" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/dhruv-lodaliya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhruv-lodaliya" height="30" width="40" /></a>
-<a href="https://instagram.com/dhruv_lodaliya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dhruv_lodaliya" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/dhruv9596" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="dhruv9596" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/dhruv9596" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="dhruv9596" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dhruv_9596" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dhruv_9596" height="30" width="40" /></a>
+<p align="center">
+  <a href="mailto:dhruvlodaliya02@gmail.com"><img src="https://img.shields.io/badge/Email-dhruvlodaliya02%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/dhruv-lodaliya/"><img src="https://img.shields.io/badge/LinkedIn-dhruv--lodaliya-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.leetcode.com/dhruv_9596"><img src="https://img.shields.io/badge/LeetCode-250%2B%20solved-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://backbonejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/backbonejs/backbonejs-original-wordmark.svg" alt="backbonejs" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dhruv9596&show_icons=true&locale=en&layout=compact" alt="dhruv9596" /></p>
+### About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dhruv9596&show_icons=true&locale=en" alt="dhruv9596" /></p>
+- 💼 **Full Stack Engineer at [CoddleAI](https://coddle.ai)** (Seattle, remote, Dec 2025 to present). I work on a Node.js + TypeScript backend on Firebase and GCP Cloud Run, an LLM-powered AI assistant (OpenAI, Anthropic and Google behind one API), and a React Native app.
+- 🏢 Before that: **Staff Consultant at Abjayon** (Jan 2024 to Nov 2025), where I built JWT-secured Spring Boot REST APIs and automated batch workflows on Oracle Utilities (C2M).
+- 🎓 B.Tech in Information Technology, Dharmsinh Desai University (CGPA 8.10, 2024).
+- 🎯 **Open to SDE-1 backend / full-stack roles** in Bangalore, Pune, Hyderabad, Mumbai, Delhi NCR / Gurugram and Ahmedabad.
+
+### Some things I've built at work
+
+- **Multi-parent shared profiles** with an owner-only invite flow and cross-parent timer sync. The sync redesign cut timer API calls by over 97%.
+- **A provider-neutral AI assistant API** with conversation memory, rolled out gradually behind a Remote Config switch. I deleted 80+ dead V1 endpoints across three repos.
+- **Scheduled AI-generated pediatrician checkup notes** using Claude with age-based safety rules, live for 100% of users.
+- **CI/CD from scratch** with GitHub Actions and Fastlane: test gates, weekly App Store submission, and an OTA pipeline with a 10% canary.
+
+### Featured projects
+
+| Project | What it shows |
+| --- | --- |
+| [**HotelManagementApp**](https://github.com/dhruv9596/HotelManagementApp) | An Airbnb-style booking backend: 29 REST endpoints, JWT + roles, pessimistic locking against double-booking, chained dynamic pricing, an hourly repricing job, and Stripe checkout with webhooks and refunds |
+| [**springboot-ecommerce-microservices**](https://github.com/dhruv9596/springboot-ecommerce-microservices) | Five Spring Boot services: Spring Cloud Gateway with custom JWT auth filters, Eureka discovery, OpenFeign, and Resilience4j circuit breakers with fallbacks |
+
+### Tech I work with
+
+**Languages:** Java · TypeScript · JavaScript · SQL · Groovy · Swift
+**Backend:** Spring Boot · Spring Security · Spring Data JPA · Spring Cloud · Node.js · Express · REST · JWT · Microservices
+**Mobile:** React Native · Swift / WidgetKit · Detox
+**AI:** OpenAI API · Anthropic Claude API · Claude Code · MCP
+**Data:** PostgreSQL · MySQL · MongoDB · Firestore · Redis · Oracle DB
+**Cloud & DevOps:** GCP (Cloud Run, Functions, Scheduler) · Firebase · AWS · Docker · GitHub Actions · Fastlane
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="Firebase" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="36" height="36"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="36" height="36"/>
+</p>
